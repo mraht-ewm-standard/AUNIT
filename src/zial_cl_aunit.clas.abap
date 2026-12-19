@@ -8,12 +8,13 @@ CLASS zial_cl_aunit DEFINITION
     INTERFACES zial_if_class_descr.
 
     CLASS-METHODS on_class_setup
-      IMPORTING iv_ign_errors      TYPE abap_bool                   DEFAULT abap_false
+      IMPORTING iv_ign_errors      TYPE abap_bool                       DEFAULT abap_false
                 iv_tdc_cnt         TYPE etobj_name
                 ir_tdc_data        TYPE REF TO data
-                it_sql_data        TYPE zial_tt_aunit_sql_test_data OPTIONAL
+                it_sql_data        TYPE zial_tt_aunit_sql_test_data     OPTIONAL
+                io_test_cases      TYPE REF TO zial_cl_aunit_test_cases OPTIONAL
       RETURNING VALUE(ro_instance) TYPE REF TO zial_cl_aunit
-      RAISING   cx_ecatt_tdc_access.
+      RAISING   zcx_error.
 
     METHODS on_setup.
     METHODS on_teardown.
@@ -25,6 +26,10 @@ CLASS zial_cl_aunit DEFINITION
 
     METHODS set_sql_data
       IMPORTING it_sql_data TYPE zial_tt_aunit_sql_test_data.
+
+    METHODS det_test_case
+      EXPORTING VALUE(es_input)    TYPE any
+                VALUE(es_expected) TYPE any.
 
   PROTECTED SECTION.
     CLASS-DATA mo_instance TYPE REF TO zial_cl_aunit.
@@ -39,13 +44,16 @@ CLASS zial_cl_aunit DEFINITION
     DATA mo_sql          TYPE REF TO if_osql_test_environment.
     DATA mt_sql_data     TYPE zial_tt_aunit_sql_test_data.
 
+    DATA mo_test_cases   TYPE REF TO zial_cl_aunit_test_cases.
+
     CLASS-METHODS create
       IMPORTING iv_ign_errors      TYPE abap_bool
                 iv_tdc_cnt         TYPE etobj_name
                 ir_tdc_data        TYPE REF TO data
                 it_sql_data        TYPE zial_tt_aunit_sql_test_data
+                io_test_cases      TYPE REF TO zial_cl_aunit_test_cases
       RETURNING VALUE(ro_instance) TYPE REF TO zial_cl_aunit
-      RAISING   cx_ecatt_tdc_access.
+      RAISING   zcx_error.
 
     METHODS register_sql_data
       IMPORTING it_sql_data TYPE zial_tt_aunit_sql_test_data.
@@ -90,11 +98,17 @@ CLASS zial_cl_aunit IMPLEMENTATION.
 
         ro_instance->register_sql_data( it_sql_data ).
 
-      CATCH cx_ecatt_tdc_access INTO DATA(lx_error).
+        IF io_test_cases IS BOUND.
+          ro_instance->mo_test_cases = io_test_cases.
+          ro_instance->mo_test_cases->deserialize( ).
+        ENDIF.
+
+      CATCH cx_ecatt_tdc_access
+            zcx_error INTO DATA(lx_error).
         IF iv_ign_errors NE abap_false.
           RETURN.
         ENDIF.
-        RAISE EXCEPTION lx_error.
+        RAISE EXCEPTION NEW zcx_error( previous = lx_error ).
 
     ENDTRY.
 
@@ -147,7 +161,8 @@ CLASS zial_cl_aunit IMPLEMENTATION.
       mo_instance = create( iv_ign_errors = iv_ign_errors
                             iv_tdc_cnt    = iv_tdc_cnt
                             ir_tdc_data   = ir_tdc_data
-                            it_sql_data   = it_sql_data ).
+                            it_sql_data   = it_sql_data
+                            io_test_cases = io_test_cases ).
     ENDIF.
     ro_instance = mo_instance.
 
@@ -182,6 +197,18 @@ CLASS zial_cl_aunit IMPLEMENTATION.
   METHOD is_active.
 
     rv_result = iv_is_active.
+
+  ENDMETHOD.
+
+
+  METHOD det_test_case.
+
+    IF mo_test_cases IS NOT BOUND.
+      RETURN.
+    ENDIF.
+
+    mo_test_cases->det_test_case( IMPORTING es_input    = es_input
+                                            es_expected = es_expected ).
 
   ENDMETHOD.
 

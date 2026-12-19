@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZIAL_AUNIT</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+    <STEXT>ABAP Unit Test</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZIAL_AUNIT</ARBGB>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;1 &amp;2 &amp;3 &amp;4</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZIAL_AUNIT</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>User didn&apos;t specify in SECATT a table index</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZIAL_AUNIT</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>User didn&apos;t specify in SECATT a numeric table index</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZIAL_AUNIT</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>User didn&apos;t specify in SECATT a table index &gt; 0</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZIAL_AUNIT</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>User didn&apos;t specify in SECATT the component name</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZIAL_AUNIT</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>User didn&apos;t specify in SECATT path to next component</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZIAL_AUNIT</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>User specified component in SECATT not existent in structure</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZIAL_AUNIT</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>User referred in SECATT to table not of type standard table</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZIAL_AUNIT</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>User referred in SECATT to index not existent in table</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZIAL_AUNIT</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>User referred in SECATT to type not yet supported</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZIAL_AUNIT</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>User didn&apos;t refer in SECATT on lowest level of table path to element</TEXT>
+    </T100>
+   </T100>
+   <I18N_LANGS>
+    <LANGU>D</LANGU>
+   </I18N_LANGS>
+   <T100_TEXTS>
+    <item>
+     <SPRSL>D</SPRSL>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;1 &amp;2 &amp;3 &amp;4</TEXT>
+    </item>
+    <item>
+     <SPRSL>D</SPRSL>
+     <MSGNR>001</MSGNR>
+     <TEXT>Benutzer hat in SECATT keinen Tabellenindex angegeben</TEXT>
+    </item>
+    <item>
+     <SPRSL>D</SPRSL>
+     <MSGNR>002</MSGNR>
+     <TEXT>Benutzer hat in SECATT keinen numerischen Tabellenindex angegeben</TEXT>
+    </item>
+    <item>
+     <SPRSL>D</SPRSL>
+     <MSGNR>003</MSGNR>
+     <TEXT>Benutzer hat in SECATT keinen Tabellenindex &gt; 0 angegeben</TEXT>
+    </item>
+    <item>
+     <SPRSL>D</SPRSL>
+     <MSGNR>004</MSGNR>
+     <TEXT>Benutzer hat in SECATT keinen Komponentennamen angegeben</TEXT>
+    </item>
+    <item>
+     <SPRSL>D</SPRSL>
+     <MSGNR>005</MSGNR>
+     <TEXT>Benutzer hat in SECATT keinen Pfad zur nächsten Komponente angegeben</TEXT>
+    </item>
+    <item>
+     <SPRSL>D</SPRSL>
+     <MSGNR>006</MSGNR>
+     <TEXT>User hat in SECATT Komponente angegeben, die in Struktur nicht existiert</TEXT>
+    </item>
+    <item>
+     <SPRSL>D</SPRSL>
+     <MSGNR>007</MSGNR>
+     <TEXT>Benutzer hat in SECATT auf Tabelle ungleich STANDARD TABLE referenziert</TEXT>
+    </item>
+    <item>
+     <SPRSL>D</SPRSL>
+     <MSGNR>008</MSGNR>
+     <TEXT>Benutzer hat in SECATT auf einen nicht-vorhandenen Tab.index referenziert</TEXT>
+    </item>
+    <item>
+     <SPRSL>D</SPRSL>
+     <MSGNR>009</MSGNR>
+     <TEXT>Benutzer hat in SECATT auf einen bisher nicht unterstützen Datentyp ref.</TEXT>
+    </item>
+    <item>
+     <SPRSL>D</SPRSL>
+     <MSGNR>010</MSGNR>
+     <TEXT>Benutzer hat in SECATT nicht auf unterster Tabellenpfad auf Element ref.</TEXT>
+    </item>
+   </T100_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

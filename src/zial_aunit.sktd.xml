@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SKTD" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SKTD>
+    <METADATA>
+     <DESCRIPTION>Documentation for ZIAL_AUNIT</DESCRIPTION>
+     <LANGUAGE>EN</LANGUAGE>
+     <ABAP_LANGU_VERSION>0</ABAP_LANGU_VERSION>
+    </METADATA>
+    <REF_OBJECT>
+     <TYPE>DEVC/K</TYPE>
+     <NAME>ZIAL_AUNIT</NAME>
+    </REF_OBJECT>
+    <ELEMENTS>
+     <item>
+      <ID>ZIAL_AUNIT</ID>
+      <REF>
+       <URI>/sap/bc/adt/packages/zial_aunit</URI>
+       <TYPE>DEVC/K</TYPE>
+       <NAME>ZIAL_AUNIT</NAME>
+       <DESCRIPTION>ABAP Unit Test</DESCRIPTION>
+      </REF>
+      <TEXT>UmlzayBMZXZlbHM6CiogQ1JJVElDQUw6IEEgdGVzdCBjaGFuZ2VzIHN5c3RlbSBzZXR0aW5ncyBv
+ciBjdXN0b21pemluZyBkYXRhCiogREFOR0VST1VTOiBBIHRlc3QgY2hhbmdlcyBwZXJzaXN0ZW50
+IGRhdGEKKiBIQVJNTEVTUzogQSB0ZXN0IGRvZXMgbm90IGNoYW5nZSBzeXN0ZW0gc2V0dGluZ3Mg
+b3IgcGVyc2lzdGVudCBkYXRhCgpEdXJhdGlvbiBMZXZlbHM6CiogU0hPUlQ6IEFuIGltcGVyY2Vw
+dGlibGUgZXhlY3V0aW9uIHRpbWUgb2Ygc29tZSBmZXcgc2Vjb25kcyBpcyBleHBlY3RlZC4KKiBN
+RURJVU06IEEgbm90aWNlYWJsZSBleGVjdXRpb24gdGltZSBvZiBhcm91bmQgYSBtaW51dGUgaXMg
+ZXhwZWN0ZWQuCiogTE9ORzogQSB2ZXJ5IG5vdGljZWFibGUgZXhlY3V0aW9uIHRpbWUgb2YgbW9y
+ZSB0aGFuIG9uZSBtaW51dGUgaXMgZXhwZWN0ZWQu</TEXT>
+      <CAN_HAVE_DOCUMENTATION>X</CAN_HAVE_DOCUMENTATION>
+      <LINKS>
+       <item>
+        <HREF>/sap/bc/adt/repository/informationsystem/elementinfo?path=zial_aunit&amp;type=devc/k</HREF>
+        <REL>http://www.sap.com/adt/relations/elementinfo</REL>
+        <TYPE>application/vnd.sap.adt.elementinfo+xml</TYPE>
+        <TITLE>Show Element Information</TITLE>
+       </item>
+      </LINKS>
+      <SHORTTEXT_OBLIGATION>forbidden</SHORTTEXT_OBLIGATION>
+      <LONGTEXT_OBLIGATION>optional</LONGTEXT_OBLIGATION>
+     </item>
+    </ELEMENTS>
+   </SKTD>
+  </asx:values>
+ </asx:abap>
+</abapGit>
